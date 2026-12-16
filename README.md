@@ -37,7 +37,7 @@ At **Panimalar Engineering College (CSE)**, curiosity turned into craft — lear
 - **Sanjai S** — gave me my first Cyber Security Club Coordinator role
 - **Amithabh D K** — guided my technical and personal growth
 - **Sanjith Roshan U** · **Rishyendra M** · **Akshitha RS & Malathi Balaraman**
-- **Kevin Harry A** — my close friend and constant supporter
+- **Kevin Harry A** — friend and constant supporter
  
 </details>
  

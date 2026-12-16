@@ -1,115 +1,157 @@
-# Hi there, I'm Hemanth Karal Varmaa M (0xDEADVrm) 👋
-
-### Cybersecurity Analyst | Red Team | AI Security | VAPT | Python Developer
-
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Building%20Secure%20Futures%20in%20Cyberspace&fontSize=40&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20AI%20Security%20%7C%20Red%20Team%20Ops&descAlignY=55)
-
----
-## 📖 My Cybersecurity Journey
-
-My story began in the **8th standard**, long before I understood what cybersecurity really was.  
-All I knew was one thing:
-
-> **I loved hacking — not “ethical hacking”… just hacking.**
-
-Starting as a **Bio-Maths student**, my curiosity for technology didn’t follow the normal academic path.  
-I used to install random tools on my dad’s computer, break it, corrupt it, fix it again, and repeat — yet he never scolded me.  
-My **first-ever attack technique** was *phishing*, like a typical script-kiddie exploring the digital world without limits.
-
-Later, I searched for many cybersecurity-focused colleges but couldn’t find the right one…  
-So I chose **Panimalar Engineering College (CSE Dept)** — and it became the **biggest turning point** of my life.
-
-From my **1st year**, I started real cybersecurity learning.  
-My seniors shaped my entire path:
-
-### ⭐ People Who Built My Foundation
-- Kabil Preetham K & Ogrelix Team  
-- Sanjai S  
-- Sanjith Roshan U  
-- Amithabh D K  
-- Rishyendra M  
-- Akshitha RS & Malathi Balaraman  
-
-Alongside them, I had strong personal support from my close friend **Kevin Harry A**, who consistently encouraged me and stood by me throughout my journey.
-
-### ⭐ Turning Moments
-- **Sanjai S** gave me my first major role: *Cyber Security Club Student Co-ordinator*.  
-- **Amithabh** guided me step-by-step technically and mentally.  
-- **Kabil Preetham K** opened a life-changing opportunity — my **first real-time project experience**.
-
-These people transformed me from a curious kid → into a **serious cybersecurity professional**.
-
-
----
-
-## 🧪 Certifications
-
-- CISCO – Ethical Hacking  
-- C-DAC Hyderabad – Machine Learning for Cyber Security  
-- NIELIT Kerala – Machine Learning Using Python  
-- NIELIT Kerala – Python for Beginners  
-
----
-
-## 💼 Experience & Internships
-
-| Organization | Role | Mode |
-|-------------|------|------|
-| Learnflu | Cyber Security Intern | Online |
-| IITM MedsecureX | Security Analyst | Hybrid |
-
----
-
-## 🛠 Projects / Tools
-
-| Project | Category | Description |
-|--------|----------|-------------|
-| **GhostScan** | `Security Tool` | Automated recon + subdomain scanning tool for OSINT & vulnerability workflow. |
-
----
-
-## 🧰 Tech Stack
-
-### **Languages & Frameworks**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-</p>
-
-### **Cybersecurity & AI Tools**
-<p>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Metasploit-333333?style=for-the-badge&logo=metasploit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-</p>
-
----
-
-## 🏆 Mission & Vision
-To build **AI-powered cybersecurity tools** that help secure digital ecosystems against real-world cyber threats.  
-Focused on **Red Teaming**, **AI Security**, **Autonomous Threat Detection**, and **Secure Architecture Design**.
-
----
-
-## 📊 GitHub Stats
-
 <div align="center">
-  <img src="https://ghchart.rshah.org/8b5a2b/KabilPreethamK" alt="Kabil Preetham's Github Chart" class="min-w-[800px] w-full">
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<p align="left">
-<a href="https://varmaa.my.canva.site/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="mailto:hemanthkarl07@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://linkedin.com/in/varmaa07" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+ 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=8A2BE2&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Hemanth+Karal+Varmaa+M+%F0%9F%91%8B;aka+0xDEADVrm;AI+Security+Engineering+Lead;Jr.+Cybersecurity+Analyst;Red+Team+%7C+AI+Security+%7C+VAPT;Building+AI-powered+security+tools" alt="Typing SVG"/>
+ 
+<p>
+  <img src="https://img.shields.io/badge/AI_Security_Engineering_Lead-%238A2BE2.svg?style=for-the-badge&logo=anthropic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jr._Cybersecurity_Analyst-%238A2BE2.svg?style=for-the-badge&logo=hackaday&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Red_Team-%238A2BE2.svg?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AI_Security-%238A2BE2.svg?style=for-the-badge&logo=ollama&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bug_Hunter-%238A2BE2.svg?style=for-the-badge&logo=bugcrowd&logoColor=white"/>
 </p>
-
+ 
+<img src="https://github-readme-stats.vercel.app/api?username=0xDEADVrm&show_icons=true&theme=radical&hide_border=true&title_color=8A2BE2&icon_color=8A2BE2&text_color=ffffff&bg_color=0d1117" height="180px" alt="GitHub stats"/>
+<img src="https://streak-stats.demolab.com?user=0xDEADVrm&theme=radical&hide_border=true&ring=8A2BE2&fire=8A2BE2&currStreakLabel=8A2BE2&background=0d1117" height="180px" alt="GitHub streak"/>
+ 
+> 💻 *"Every breached system teaches you more than a textbook ever will."*
+ 
+</div>
+ 
 ---
-
-## ⚡ Quote I Live By  
-> **“Every breached system teaches you more than a textbook ever will.”**
-
+ 
+## 🧬 Origin Story
+ 
+My story began in the **8th standard**, long before I understood what cybersecurity really was.
+ 
+> **I loved hacking — not "ethical hacking"… just hacking.**
+ 
+A **Bio-Maths student** by background, I experimented with tools on my father's computer, broke things, fixed them and kept exploring. Phishing was my first look at real attack techniques.
+ 
+At **Panimalar Engineering College (CSE)**, curiosity turned into craft — learning from seniors, mentors and friends who shaped my technical foundation.
+ 
+<details>
+<summary><b>⭐ People who built my foundation</b></summary>
+<br>
+ 
+- **Kabil Preetham K & Ogrelix Team** — introduced me to my first real-time project
+- **Sanjai S** — gave me my first Cyber Security Club Coordinator role
+- **Amithabh D K** — guided my technical and personal growth
+- **Sanjith Roshan U** · **Rishyendra M** · **Akshitha RS & Malathi Balaraman**
+- **Kevin Harry A** — my close friend and constant supporter
+ 
+</details>
+ 
+---
+ 
+## 🏆 Hall of Wins
+ 
+| | Achievement |
+|:-:|:--|
+| 🥈 | **BOSS OS Bug Bounty 2026** — 2nd Prize, Overall India Rankings · Team FSociety (₹3,00,000) |
+| 🏅 | **Responsible Disclosure** — Hall of Fame recognition |
+| 🔴 | **TryHackMe** — Top 4% |
+| 🇲🇾 | **Cybertronium, Malaysia** — Certified Penetration Tester training, 96% |
+| 🧪 | **Cybercom CTF 2025** — 21st Place |
+| 💻 | **MindSprint 2K26** — National-level hackathon participant |
+| 🤝 | **PEC Hacks 4.0** — Volunteer |
+ 
+---
+ 
+## 🚀 Featured Projects
+ 
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h3>🛰️ ARGUS-AG X</h3>
+      <sub>Autonomous AI-powered security assessment framework</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>📱 CELLGUARD</h3>
+      <sub>Android security monitoring & validation</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>📡 EchoForensics</h3>
+      <sub>Wi-Fi CSI-based physical intrusion detection research</sub>
+    </td>
+  </tr>
+</table>
+ 
+---
+ 
+## 🔧 Tech Arsenal
+ 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,html,bash,linux,kali,git,docker,vscode,github&theme=dark" alt="Skills"/>
+</p>
+ 
+<p align="center">
+  <img src="https://img.shields.io/badge/Burp_Suite-%238A2BE2.svg?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Metasploit-%238A2BE2.svg?style=for-the-badge&logo=metasploit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nmap-%238A2BE2.svg?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Wireshark-%238A2BE2.svg?style=for-the-badge&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ollama-%238A2BE2.svg?style=for-the-badge&logo=ollama&logoColor=white"/>
+</p>
+ 
+---
+ 
+## 🎓 Certifications
+ 
+<p align="center">
+  <img src="https://img.shields.io/badge/CPT_v4-RedTeam_Hacker_Academy-0d1117?style=flat-square&labelColor=8A2BE2"/>
+  <img src="https://img.shields.io/badge/Claude_Certified_Architect-Professional-0d1117?style=flat-square&labelColor=8A2BE2&logo=anthropic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microsoft-Identity_%26_Access_Admin_Associate-0d1117?style=flat-square&labelColor=8A2BE2"/>
+  <img src="https://img.shields.io/badge/Microsoft-SC--900_Fundamentals-0d1117?style=flat-square&labelColor=8A2BE2"/>
+  <img src="https://img.shields.io/badge/Saviynt-Identity_Security_for_AI_Age-0d1117?style=flat-square&labelColor=8A2BE2"/>
+  <img src="https://img.shields.io/badge/C--DAC-ML_for_Cyber_Security_(Grade_A)-0d1117?style=flat-square&labelColor=8A2BE2"/>
+</p>
+ 
+---
+ 
+## 💼 Experience
+ 
+| Organization | Role |
+|:--|:--|
+| **Brain O Vision** | Incoming Intern — Jan 2027 |
+| **Learnflu** | Cyber Security Analyst |
+| **IITM MedsecureX** | Security Analyst |
+| **CRIAI** | Cyber Security Intern |
+| **ASSR Emphorium** | Cybersecurity Intern |
+| **WhiteSec – Panimalar** | 3rd Year Coordinator |
+ 
+---
+ 
+<div align="center">
+ 
+## 🎯 Mission
+ 
+**Building AI-powered cybersecurity solutions that strengthen digital ecosystems.**
+<br>
+<sub>Red Teaming · AI Security · Autonomous Threat Detection · VAPT · Secure Architecture</sub>
+ 
+<br><br>
+ 
+<img src="https://raw.githubusercontent.com/0xDEADVrm/0xDEADVrm/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake animation"/>
+ 
+</div>
+ 
+## 🌐 Connect With Me
+ 
+<p align="center">
+  <a href="https://varmaa.my.canva.site/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-%238A2BE2.svg?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/varmaa07" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-%238A2BE2.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/0xDEADVrm" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-%238A2BE2.svg?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="mailto:varmaa.org@gmail.com">
+    <img src="https://img.shields.io/badge/Email-%238A2BE2.svg?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+ 
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=0xDEADVrm&color=8A2BE2&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
+</div>
+ 

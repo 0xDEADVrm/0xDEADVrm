@@ -137,7 +137,7 @@ At **Panimalar Engineering College (CSE)**, curiosity turned into craft — lear
 ## 🌐 Connect With Me
  
 <p align="center">
-  <a href="https://varmaa.my.canva.site/" target="_blank">
+  <a href="https://varmaa.me/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-%238A2BE2.svg?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
   <a href="https://linkedin.com/in/varmaa07" target="_blank">

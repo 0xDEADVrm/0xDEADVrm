@@ -1,10 +1,10 @@
 <div align="center">
  
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=8A2BE2&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Hemanth+Karal+Varmaa+M+%F0%9F%91%8B;aka+0xDEADVrm;AI+Security+Engineering+Lead;Jr.+Cybersecurity+Analyst;Red+Team+%7C+AI+Security+%7C+VAPT;Building+AI-powered+security+tools" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=8A2BE2&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Hemanth+Karal+Varmaa+M+%F0%9F%91%8B;aka+0xDEADVrm;Red+Teamer;AI+Security+Builder;Red+Team+%7C+AI+Security+%7C+VAPT;Building+AI-powered+security+tools" alt="Typing SVG"/>
  
 <p>
-  <img src="https://img.shields.io/badge/AI_Security_Engineering_Lead-%238A2BE2.svg?style=for-the-badge&logo=anthropic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jr._Cybersecurity_Analyst-%238A2BE2.svg?style=for-the-badge&logo=hackaday&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AI_Security_Builder-%238A2BE2.svg?style=for-the-badge&logo=anthropic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Red_Teamer-%238A2BE2.svg?style=for-the-badge&logo=hackaday&logoColor=white"/>
   <img src="https://img.shields.io/badge/Red_Team-%238A2BE2.svg?style=for-the-badge&logo=kalilinux&logoColor=white"/>
   <img src="https://img.shields.io/badge/AI_Security-%238A2BE2.svg?style=for-the-badge&logo=ollama&logoColor=white"/>
   <img src="https://img.shields.io/badge/Bug_Hunter-%238A2BE2.svg?style=for-the-badge&logo=bugcrowd&logoColor=white"/>

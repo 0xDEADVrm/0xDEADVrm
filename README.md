@@ -112,10 +112,9 @@ At **Panimalar Engineering College (CSE)**, curiosity turned into craft — lear
 | Organization | Role |
 |:--|:--|
 | **Brain O Vision** | Incoming Intern — Jan 2027 |
-| **Learnflu** | Cyber Security Analyst |
-| **IITM MedsecureX** | Security Analyst |
+| **Learnflu** | Cybersecurity Intern |
+| **ASSR Emporium (MedSecureX)** | Cybersecurity Intern |
 | **CRIAI** | Cyber Security Intern |
-| **ASSR Emphorium** | Cybersecurity Intern |
 | **WhiteSec – Panimalar** | 3rd Year Coordinator |
  
 ---
@@ -146,7 +145,7 @@ At **Panimalar Engineering College (CSE)**, curiosity turned into craft — lear
   <a href="https://github.com/0xDEADVrm" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-%238A2BE2.svg?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="mailto:varmaa.org@gmail.com">
+  <a href="mailto:hemanthkarl07@gmail.com">
     <img src="https://img.shields.io/badge/Email-%238A2BE2.svg?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
